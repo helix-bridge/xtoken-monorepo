@@ -58,6 +58,7 @@ export const tronChain: ChainConfig = {
           target: { network: "darwinia-dvm", symbol: "RING" },
           bridge: { category: "xtoken-darwinia-tron" },
           action: "redeem",
+          hidden: true,
         },
       ],
       category: "ring",
